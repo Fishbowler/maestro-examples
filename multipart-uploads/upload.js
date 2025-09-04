@@ -1,4 +1,4 @@
-const response = http.post('https://httpbin.org/anything', {
+const response = http.post('https://eu.httpbin.org/anything', {
     multipartForm: {
         imagefile: {
             filePath: "maestro.png",
