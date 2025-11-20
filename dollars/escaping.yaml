@@ -1,0 +1,4 @@
+appId: com.notused
+---
+- evalScript: ${output.cost = '\$5'} # Becomes $5
+- assertVisible: ${'.*\' + output.cost + '.*'} # Requires its own escape to build the selector

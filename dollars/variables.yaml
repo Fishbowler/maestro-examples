@@ -1,0 +1,6 @@
+appId: com.notused
+jsEngine: graaljs
+env:
+  DOLLAR: '$'
+---
+- evalScript: ${console.log(DOLLAR + (80).toFixed(2))}
