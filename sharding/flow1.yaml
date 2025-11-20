@@ -1,0 +1,5 @@
+appId: com.apple.mobilecal
+---
+- launchApp
+- assertVisible: "What's new in Calendar"
+- assertVisible: kwyjibo
