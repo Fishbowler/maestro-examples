@@ -1,0 +1,13 @@
+appId: com.notused
+---
+- evalScript: ${console.log('Colour - ' + faker.color().name())}
+- evalScript: ${console.log('Chess opening - ' + faker.chess().opening())}
+
+- evalScript: ${output.thisName = faker.name().firstName()}
+- evalScript: ${output.thisCreditCard = faker.expression('#{finance.creditcard}')} // same as faker.finance().creditcard()
+- evalScript: ${console.log(output.thisName + ' has a credit card number ' + output.thisCreditCard)}
+
+- evalScript: ${console.log(faker.lordOfTheRings().character() + ' is in ' + faker.lordOfTheRings().location())}
+
+- evalScript: ${output.thisNumber = faker.expression("#{number.numberBetween '1' '10'}")}
+- evalScript: ${console.log('Random number between 1 and 10 = ' + output.thisNumber)}
