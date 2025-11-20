@@ -1,0 +1,56 @@
+appId: com.notused
+env:
+  TRUE_THING: ${THING || true}
+  FALSE_THING: ${THING || false}
+---
+- runFlow:
+    when:
+      true: ${TRUE_THING}
+    commands:
+      - evalScript: ${"TRUE_THING is true"}
+
+- runFlow:
+    when:
+      true: ${!TRUE_THING}
+    commands:
+      - evalScript: ${"!TRUE_THING is true"}
+
+- runFlow:
+    when:
+      true: ${!!TRUE_THING}
+    commands:
+      - evalScript: ${"!!TRUE_THING is true"}
+
+- runFlow:
+    when:
+      true: ${FALSE_THING}
+    commands:
+      - evalScript: ${"FALSE_THING is true"}
+
+- runFlow:
+    when:
+      true: ${!FALSE_THING}
+    commands:
+      - evalScript: ${"!FALSE_THING is true"}
+
+- runFlow:
+    when:
+      true: ${!!FALSE_THING}
+    commands:
+      - evalScript: ${"!!FALSE_THING is true"}
+
+
+
+
+- runFlow:
+    when:
+      true: ${TRUE_THING == "true"}
+    commands:
+      - evalScript: ${"TRUE_THING is true (string)"}
+
+- runFlow:
+    when:
+      true: ${FALSE_THING == "false"}
+    commands:
+      - evalScript: ${"FALSE_THING is false (string)"}
+

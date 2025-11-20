@@ -1,0 +1,14 @@
+appId: com.notused.android
+---
+- pressKey: Home
+- tapOn: Search
+- inputText: 'abcdefgh'
+
+- repeat:
+    times: 30
+    commands:     
+      - assertVisible: 'abcdefgh'
+      - eraseText: 4
+      - assertNotVisible: 'abcdefgh'
+      - assertVisible: 'abcd'
+      - inputText: 'efgh'
