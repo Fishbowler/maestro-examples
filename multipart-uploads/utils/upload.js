@@ -1,7 +1,7 @@
 const response = http.post('https://eu.httpbin.org/anything', {
     multipartForm: {
         imagefile: {
-            filePath: "subfolder/maestro.png",
+            filePath: "utils/maestro.png",
         },
         name: "logo"
     }
